@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: white;
+}
+
+#cabecalho {
+    padding: 28px 56px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 56px;
+    width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+}
+
+#container {
+    background: url("./img/background.jpg");
+    padding-bottom: 140px;
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+
+#logo {
+    height: 24px;
+}
+
+#botao-entrar {
+    background-color: red;
+    font-size: 16px;
+    padding-top: 8px;
+    padding-left: 18px;
+    padding-right: 18px;
+    border: 0;
+    border-radius: 4px;
+    float: right;
+}
+
+#paragrafo-assista {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+#paragrafo-pronto {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+input {
+    width: 500px;
+    padding-left: 10px;
+}
+
+#botao-email {
+    color: white;
+    background-color: red;
+    width: 250px;
+    border: 0;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#formulario {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    height: 60px;
+
+}
+
+#rodape {
+    color: white;
+    background-color: black;
+    border-top: 4px solid #303030;
+    padding: 100px 0;
+}
+
+h2 {
+    font-size: 50px;
+    text-align: center;
+
+}
+
+#botao-pergunta {
+    background-color: #303030;
+    color: white;
+    width: 700px;
+    height: 70px;
+    display: block;
+    font-size: 28px;
+    margin: 40px;
+    text-align: left;
+    padding-left: 20px;
+    border: 0;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+}
+
+#pergunta {
+    width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    font-size: 20px;
+    background-color: #303030;
+    padding: 20px;
+    color: white;
+}
+
+#botao-pergunta img {
+    color: white;
+    float: right;
+    height: 20px;
+    margin-top: 8px;
+    margin-right: 10px;
+}
